@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/v1/airline/:op","destination":"/api/airline?op=:op"}]}

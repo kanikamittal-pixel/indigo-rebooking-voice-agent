@@ -1,0 +1,40 @@
+{
+  "definition": {
+    "key": "custom_task",
+    "name": "get_booking",
+    "parameters": {
+      "type": "object",
+      "required": [
+        "pnr",
+        "last_name"
+      ],
+      "properties": {
+        "pnr": {
+          "type": "string",
+          "description": "6-character PNR, letters and digits, for example SB7K2P. Remove spaces. Exactly 6 English letters or digits, no spaces. Exactly 6 English letters or digits, no spaces."
+        },
+        "last_name": {
+          "type": "string",
+          "description": "Passenger's last name as the caller says it. In English letters only, for example Gupta, never Hindi script. In English letters only, for example Gupta, never Hindi script."
+        }
+      }
+    },
+    "description": "Use this first, as soon as the caller has told you their PNR and last name. It verifies the booking and returns the flight and its status. If it returns an error, ask the caller to spell the PNR again.",
+    "pre_call_message": "Thank you. One moment while I pull up your booking."
+  },
+  "request": {
+    "url": "https://indigo-memory-api.vercel.app/v1/airline/bookings",
+    "nodes": null,
+    "param": {
+      "pnr": "%(pnr)s",
+      "last_name": "%(last_name)s"
+    },
+    "scope": null,
+    "method": "GET",
+    "headers": {},
+    "api_token": "Bearer <COURSE_MOCK_API_KEY>",
+    "pre_call_message": null,
+    "pre_call_webhook_url": null,
+    "pre_call_webhook_param": null
+  }
+}
