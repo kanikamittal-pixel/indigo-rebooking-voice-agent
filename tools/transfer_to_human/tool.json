@@ -1,0 +1,40 @@
+{
+  "definition": {
+    "key": "custom_task",
+    "name": "transfer_to_human",
+    "parameters": {
+      "type": "object",
+      "required": [
+        "pnr",
+        "reason"
+      ],
+      "properties": {
+        "pnr": {
+          "type": "string",
+          "description": "The caller's PNR if known, otherwise NONE."
+        },
+        "reason": {
+          "type": "string",
+          "description": "Short reason in English, for example: asked for a person, verification failed twice."
+        }
+      }
+    },
+    "description": "Records that a human agent has to take over this call. Call it whenever you hand off, before you say goodbye. It does not need verification.",
+    "pre_call_message": "Please stay on the line a moment."
+  },
+  "request": {
+    "url": "https://indigo-memory-api.vercel.app/v1/airline/handoff",
+    "nodes": null,
+    "param": {
+      "pnr": "%(pnr)s",
+      "reason": "%(reason)s"
+    },
+    "scope": null,
+    "method": "POST",
+    "headers": {},
+    "api_token": "Bearer <COURSE_MOCK_API_KEY>",
+    "pre_call_message": "Please stay on the line a moment.",
+    "pre_call_webhook_url": null,
+    "pre_call_webhook_param": null
+  }
+}
