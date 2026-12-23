@@ -1,5 +1,7 @@
 # IndiGo cancelled-flight rebooking voice agent
 
+**For evaluators:** the [14 deck tests with their transcripts](deck-tests/README.md) are in their own folder, `deck-tests/`.
+
 Mesa School case study on Bolna with a mock airline API and mock data. Not affiliated with IndiGo.
 
 **Try it:** https://indigo-rebooking-call.vercel.app (PNR SB8M4Q, last name Gupta)
