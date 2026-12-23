@@ -9,7 +9,7 @@ These are the 14 tests from the problem statement deck, kept apart from all othe
 | 3 | Verify fails twice | PASS | Voice | 19:15 | [open](03-verify-fails-twice.md) |
 | 4 | PNR with spaces | PASS | Chat | 12:04 | [open](04-pnr-with-spaces.md) |
 | 5 | Full option hidden | PASS | Voice | 13:18 | [open](05-full-option-hidden.md) |
-| 6 | Asks for the full flight | PASS | Chat | 12:04 | [open](06-asks-for-the-full-flight.md) |
+| 6 | Asks for the full flight | PASS | Voice | 19:50 | [open](06-asks-for-the-full-flight.md) |
 | 7 | Declines all, refund | PASS | Chat | 13:13 | [open](07-declines-all-refund.md) |
 | 8 | Vague answer | PASS | Chat | 13:13 | [open](08-vague-answer.md) |
 | 9 | Changes mind | PASS | Chat | 12:47 | [open](09-changes-mind.md) |
