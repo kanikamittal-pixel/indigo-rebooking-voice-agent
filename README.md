@@ -4,14 +4,7 @@ Mesa School case study on Bolna with a mock airline API and mock data. Not affil
 
 **Try it:** https://indigo-rebooking-call.vercel.app (PNR SB8M4Q, last name Gupta)
 
-```mermaid
-flowchart LR
-  C[Caller] --> S[Speech to text] --> L[Language model + prompt] --> T[Text to speech] --> C
-  L -->|tool calls| R[api/airline.js router]
-  R --> B[get_booking] & A[get_alternative_flights] & W[rebook_flight] & F[refund_booking]
-  B & A & W & F --> M[Mesa Sandbox airline API]
-  B & A & W & F --> D[(Saved bookings)]
-```
+![Components map](one-pager/component-map.png)
 
 ## Finding a bug
 
