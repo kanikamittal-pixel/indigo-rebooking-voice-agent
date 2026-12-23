@@ -14,6 +14,7 @@ Mesa School case study on Bolna with a mock airline API and mock data. Not affil
 | Wrong flights or seat counts | `tools/get_alternative_flights/` | `tool/get-alternative-flights` |
 | Wrong seat, double or full-flight booking | `tools/rebook_flight/` | `tool/rebook-flight` |
 | Refund without a yes, wrong amount | `tools/refund_booking/` | `tool/refund-booking` |
+| Handoff not recorded | `tools/transfer_to_human/` | `tool/transfer-to-human` |
 | What the agent says or asks | `agent/prompt.md` | `main` |
 
 `main` has everything. Each `tool/...` branch has the shared code plus that one tool.

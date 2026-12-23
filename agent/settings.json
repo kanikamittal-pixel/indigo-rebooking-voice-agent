@@ -2,7 +2,7 @@
   "welcome_message": "Hello, this is Asha calling from IndiGo about a cancelled flight on your booking. Could you tell me your PNR and last name?",
   "transcriber": {
     "model": "nova-3",
-    "keywords": "IndiGo,PNR,Sharma,Gupta,Das,Kumar,Bengaluru,Hyderabad,Kolkata,rebook,refund",
+    "keywords": "IndiGo,PNR,Sharma,Gupta,Das,Bengaluru,Hyderabad,Kolkata,rebook,refund",
     "language": "hi",
     "provider": "deepgram",
     "endpointing": 900

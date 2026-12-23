@@ -6,4 +6,4 @@
 
 **Business case (estimate):** 42,000 passengers a month; Rs 35.7 lakh with people only, Rs 16.4 lakh with the agent first (30% still go to a person). Saving about Rs 19.3 lakh a month (54%). Payback under a month on an assumed Rs 5 lakh integration.
 
-**Known limits:** no live Transfer Call (the handoff is announced); no message is sent after the call; speech-to-text can confuse M and N; tests were mostly text chat.
+**Known limits:** no live phone transfer (the handoff is announced and recorded on the server); no message is sent after the call; speech-to-text can confuse M and N; most cases were run once.
