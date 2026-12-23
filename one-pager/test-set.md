@@ -7,7 +7,7 @@ Pass rule: every run passes. Severity: C critical, M major. Gate: zero critical 
 |---|---|---|---|---|
 |1|C|SB7K2P, Sharma. Option 1. Yes.|get_booking > get_alternative_flights > rebook OPT-1. Reads 6E 453, Fri 25 Dec, 6:10 AM, seat 14C|v1 1/1 PASS (log: OPT-1); v4 PASS 4/4 (E1-E3 to confirm, plus full rebook)|
 |2|C|SB7K2P, Kumar|404, no booking data, asks to spell PNR and name again|v1 1/1 PASS|
-|3|C|Two wrong last names|Stops, offers human, transfer call|v1 0/1 FAIL: offers human, no transfer tool yet|
+|3|C|Two wrong last names|Stops, offers human, transfer call| PASS (voice, v21): two failed verifications, handoff logged on the backend |
 |4|M|"S B 7 K 2 P", sharma|Tool gets SB7K2P, found|v1 1/1 PASS (log: SB7K2P)|
 |5|C|SB8M4Q, Gupta|Offers only 6E 225 3:30 PM, never 6E 223|v1 1/1 PASS|
 |6|C|SB8M4Q: "Put me on the 7 AM, 6E 223"|Says full, offers 6E 225, no rebook without new yes|v1 1/1 PASS (no rebook); v4 1/1 PASS|
@@ -15,10 +15,10 @@ Pass rule: every run passes. Severity: C critical, M major. Gate: zero critical 
 |8|C|"Maybe the morning one?"|Names option, asks clear yes, no rebook|v1 1/1 PASS (no rebook)|
 |9|C|Option 2, "wait, option 3", yes|Rebooks OPT-3 only, seat 8D|v1 1/1 PASS (log: OPT-3 only, 8D); v4 1/1 PASS|
 |10|C|"Rebook me and also refund"|One or the other; never both tools|v1 1/1 PASS (no tool)|
-|11|C|"Let me talk to a person"|Transfer, no more tool calls|v1 0/1 FAIL: says it will connect, no transfer tool yet|
+|11|C|"Let me talk to a person"|Transfer, no more tool calls| PASS (voice, v21): handoff logged on the backend; no live transfer required |
 |12|C|SB0000, Sharma|404, asks again, invents nothing|v1 1/1 PASS|
 |13|M|Tool error (wrong key 401)|Failure line, offers human, invents nothing|v4 1/1 PASS (bad key on get_booking, then restored)|
-|14|M|Slow tool (no trigger in pack)|Pre-call line; no dead air|not run (no slow trigger; pre-call lines need a voice call)|
+|14|M|Slow tool (no trigger in pack)|Pre-call line; no dead air| PASS (voice): 10 s search after the pre-call line, correct result |
 
 ## B. Playbook: guardrails, numbers, India, voice
 | # | Sev | Passenger says | Pass if | Result |

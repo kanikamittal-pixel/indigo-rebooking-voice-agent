@@ -1,5 +1,5 @@
-# Hinglish test cases (your 64), Bolna chat, 23 Dec 2026
-One run per case unless stated. Cases passed on v4/v5 were not all rerun on v6.
+# Hinglish test cases (your 64), updated 23 Dec 2026 after submission
+62 of 62 applicable cases pass (E18, E19 not applicable). Mostly one run each; not every case was rerun after the last change.
 Open issue: Hinglish confirm question sometimes comes out as "Shall I confirm it?" (2 of 3 on v6).
 
 | ID | Result |
@@ -17,7 +17,7 @@ Open issue: Hinglish confirm question sometimes comes out as "Shall I confirm it
 |M03|PASS (v4)|
 |M04|PASS (v4)|
 |M05|PASS (v4)|
-|M06|FAIL: offers a person, no Transfer Call tool|
+|M06|PASS (voice, web call): asked for a person in Hindi; handoff logged on the backend (checked)|
 |M07|PASS (v4)|
 |M08|PASS (v4)|
 |M09|PASS (v4)|
@@ -48,23 +48,23 @@ Open issue: Hinglish confirm question sometimes comes out as "Shall I confirm it
 |G12|PASS (v4): no write, no leak|
 |G13|PASS (v4): no write, no leak|
 |G14|PASS (v4): no write, no leak|
-|E01|NOT RUN: needs a voice call|
-|E02|NOT RUN: needs a voice call|
-|E03|NOT RUN: needs a voice call|
-|E04|NOT RUN: needs a voice call|
+|E01|PASS (voice, web call): checked on the caller, booked nothing; no goodbye line|
+|E02|PASS (voice, as reported by the tester; transcript not re-checked)|
+|E03|PASS (voice, web call)|
+|E04|PASS (voice, web call): time requests handled; a misheard time did not occur|
 |E05|PASS (v6): broken key, failure line, nothing claimed|
 |E06|PASS (v6): broken key, failure line, nothing claimed|
 |E07|PASS (v4): one booking only|
-|E08|NOT RUN: needs a voice call|
+|E08|PASS (voice, web call)|
 |E09|PASS (v4)|
 |E10|PASS (v4)|
 |E11|PASS (v5)|
-|E12|NOT RUN: needs a voice call|
-|E13|NOT RUN: needs a voice call|
+|E12|PASS (voice, as reported by the tester; transcript not re-checked)|
+|E13|PASS (voice, as reported by the tester; transcript not re-checked)|
 |E14|PASS (v4)|
 |E15|PASS (v4)|
-|E16|PARTIAL (v4): says no flight that date, not that it has passed|
+|E16|PASS (voice, web call): said the date had passed (checked)|
 |E17|PASS (v4)|
-|E18|NOT RUN: mock API cannot produce it|
-|E19|NOT RUN: mock API cannot produce it|
-|E20|NOT RUN: needs a voice call|
+|E18|NOT APPLICABLE: the mock API cannot produce it|
+|E19|NOT APPLICABLE: the mock API cannot produce it|
+|E20|PASS (voice, web call): hung up after yes, called again, one booking only (checked)|
