@@ -1,0 +1,34 @@
+{
+  "definition": {
+    "key": "custom_task",
+    "name": "get_alternative_flights",
+    "parameters": {
+      "type": "object",
+      "required": [
+        "pnr"
+      ],
+      "properties": {
+        "pnr": {
+          "type": "string",
+          "description": "Same PNR as in get_booking."
+        }
+      }
+    },
+    "description": "Use this after get_booking shows the flight is cancelled, to find other flights. Read only the options with free seats, then let the caller choose.",
+    "pre_call_message": "Let me look for other flights for you."
+  },
+  "request": {
+    "url": "https://indigo-memory-api.vercel.app/v1/airline/alternatives",
+    "nodes": null,
+    "param": {
+      "pnr": "%(pnr)s"
+    },
+    "scope": null,
+    "method": "GET",
+    "headers": {},
+    "api_token": "Bearer <COURSE_MOCK_API_KEY>",
+    "pre_call_message": null,
+    "pre_call_webhook_url": null,
+    "pre_call_webhook_param": null
+  }
+}
