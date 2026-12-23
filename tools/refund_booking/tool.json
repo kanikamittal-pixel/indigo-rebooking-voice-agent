@@ -1,0 +1,40 @@
+{
+  "definition": {
+    "key": "custom_task",
+    "name": "refund_booking",
+    "parameters": {
+      "type": "object",
+      "required": [
+        "pnr",
+        "caller_reply"
+      ],
+      "properties": {
+        "pnr": {
+          "type": "string",
+          "description": "Same PNR as in get_booking."
+        },
+        "caller_reply": {
+          "type": "string",
+          "description": "The caller's latest message, word for word."
+        }
+      }
+    },
+    "description": "Call only after you asked \"Shall I confirm it?\" about the refund and the caller replied yes in a later turn. A request for a refund is not a yes.",
+    "pre_call_message": "One moment."
+  },
+  "request": {
+    "url": "https://indigo-memory-api.vercel.app/v1/airline/refund",
+    "nodes": null,
+    "param": {
+      "pnr": "%(pnr)s",
+      "caller_reply": "%(caller_reply)s"
+    },
+    "scope": null,
+    "method": "POST",
+    "headers": {},
+    "api_token": "Bearer <COURSE_MOCK_API_KEY>",
+    "pre_call_message": "One moment.",
+    "pre_call_webhook_url": null,
+    "pre_call_webhook_param": null
+  }
+}
